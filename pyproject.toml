@@ -1,0 +1,11 @@
+[project]
+name = "lol-builds"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+  "mylib[httpx,pyyaml]",
+]
+
+[tool.uv.sources]
+mylib = { git = "https://github.com/nixonyung/mylib-python", rev = "2e7af6c0d9b53b6126ae6946955957171d6d3ceb" }
