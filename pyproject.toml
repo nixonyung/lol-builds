@@ -1,0 +1,13 @@
+[project]
+name = "lol-builds"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mylib[httpx,pydantic,tqdm]",
+    "pydantic-settings>=2.16.4",
+    "tabulate>=0.10.0",
+]
+
+[tool.uv.sources]
+mylib = { git = "https://github.com/nixonyung/mylib-python", rev = "13a9804b6431b09a88ac42e454f59e78a995a142" }
